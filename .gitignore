@@ -1,0 +1,50 @@
+# Données - Ne pas versionner les fichiers de données
+data/*
+!data/.gitkeep
+*.csv
+*.xlsx
+*.parquet
+*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Fichiers temporaires
+*.tmp
+*.log
+*.bak
+~$*
+
+# Fichiers de résultats et exports
+*_cleaned.*
+*_processed.*
+*.output
+
